@@ -876,6 +876,31 @@
     "group-title": "卫视超高清",
     "zz-definition": "UHD"
   },
+  "天津卫视4K超高清": {
+    "tvg-logo": "WeiShi/TianJin.png",
+    "group-title": "卫视超高清",
+    "zz-definition": "UHD"
+  },
+  "辽宁卫视4K超高清": {
+    "tvg-logo": "WeiShi/LiaoNing.png",
+    "group-title": "卫视超高清",
+    "zz-definition": "UHD"
+  },
+  "贵州卫视4K超高清": {
+    "tvg-logo": "WeiShi/GuiZhou.png",
+    "group-title": "卫视超高清",
+    "zz-definition": "UHD"
+  },
+  "重庆卫视4K超高清": {
+    "tvg-logo": "WeiShi/ChongQing.png",
+    "group-title": "卫视超高清",
+    "zz-definition": "UHD"
+  },
+  "江西卫视4K超高清": {
+    "tvg-logo": "WeiShi/JiangXi.png",
+    "group-title": "卫视超高清",
+    "zz-definition": "UHD"
+  },
   "BRTV北京卫视超高清HDR": {
     "tvg-logo": "WeiShi/BeiJing.png",
     "group-title": "北京超高清",
