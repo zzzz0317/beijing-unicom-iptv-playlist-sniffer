@@ -153,6 +153,36 @@
       "tvg_to": "四川卫视4K超高清",
       "tvg_from_id": 142,
       "tvg_to_id": 412
+    },
+    {
+      "tvg_from": "天津卫视高清",
+      "tvg_to": "天津卫视4K超高清",
+      "tvg_from_id": 48,
+      "tvg_to_id": 413
+    },
+    {
+      "tvg_from": "辽宁卫视高清",
+      "tvg_to": "辽宁卫视4K超高清",
+      "tvg_from_id": 51,
+      "tvg_to_id": 414
+    },
+    {
+      "tvg_from": "贵州卫视高清",
+      "tvg_to": "贵州卫视4K超高清",
+      "tvg_from_id": 55,
+      "tvg_to_id": 415
+    },
+    {
+      "tvg_from": "重庆卫视高清",
+      "tvg_to": "重庆卫视4K超高清",
+      "tvg_from_id": 57,
+      "tvg_to_id": 416
+    },
+    {
+      "tvg_from": "江西卫视高清",
+      "tvg_to": "江西卫视4K超高清",
+      "tvg_from_id": 58,
+      "tvg_to_id": 417
     }
   ],
   "epg_external": [
